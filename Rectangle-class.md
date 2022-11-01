@@ -79,11 +79,11 @@ no return
 
 ***
 
-# render();
+# draw();
 
 This function draws the rectangle to the screen
 
-```rec.render();```
+```rec.draw();```
 
 No arguments
 
