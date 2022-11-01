@@ -60,6 +60,18 @@ return: true or false (boolean)
 
 ***
 
+## render();
+
+This function renders everything that has been drawn to the screen 
+
+````g.render();```
+
+No argument
+
+No return
+
+***
+
 ## ir1
 
 This contains information about where the wiimote is on the screen
