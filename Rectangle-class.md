@@ -24,7 +24,7 @@ create a rectangle with those attributes:
 
 Constructor for the Rectangle class, it uses the default rectangle attributes
 
-```Rectangle rec2()```
+```Rectangle rec2```
 
 No arguments
 
@@ -75,3 +75,78 @@ keep in mind that positive numbers in the Y axis means the rectangle will go up
 arguments: x and y
 
 no return
+
+
+***
+
+# render();
+
+This function draws the rectangle to the screen
+
+```rec.render();```
+
+No arguments
+
+No return
+
+***
+
+# clicked(Game game);
+
+This function checks if the rectangle has been clicked
+
+It uses the class Game as an argument to use the wiimote to check the position and if the A button has been pressed inside the rectangle
+
+``` c++
+Game game(); //game class used to check if the rectangle has been clicked
+rec.clicked(game):
+
+```
+
+Arguments: Game class
+
+Return: boolean (true or false)
+
+***
+
+# is_colliding(Rectangle rec2);
+
+This function checks the collision between two rectangles (rec and rec2)
+
+```rec.is_colliding(rec2);```
+
+Arguments: Rectangle class
+
+Return: boolean (true or false)
+
+***
+
+# side_collision(Rectangle rec2);
+
+This function checks if two rectangles are having a side collision
+
+```rec.side_collision(rec2)```
+
+Arguments: Rectangle class
+
+Return: boolean (true or false)
+
+***
+
+# Variables
+
+- width
+    - Default value: 10
+
+- height
+    - Default value: 10
+
+- position
+    - x -> default value: 0
+    - y -> default value: 0
+
+- color
+    - Default value: 0x000000ff
+
+- filled
+    - Default value: true
